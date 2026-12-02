@@ -53,10 +53,11 @@ class AccountTab(QWidget):
         mode_box = QGroupBox("Cach gui text")
         ml = QVBoxLayout(mode_box)
         self.combo_send_mode = QComboBox()
-        self.combo_send_mode.addItem("Tu dong (mat khau = tung ky tu)", "auto")
+        self.combo_send_mode.addItem("Tu dong (mat khau = ADB input text)", "auto")
         self.combo_send_mode.addItem("ADB input text", "input")
         self.combo_send_mode.addItem("Tung ky tu", "char")
         self.combo_send_mode.addItem("ADB Keyboard (broadcast)", "adbkeyboard")
+        self.combo_send_mode.setCurrentIndex(1)
         ml.addWidget(self.combo_send_mode)
 
         kb_row = QHBoxLayout()
